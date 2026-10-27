@@ -16,7 +16,7 @@ Timely troubleshooting and preventive maintenance can help reduce unexpected dow
 Karsar Elevator & Escalator LLC provides elevator and escalator services across the UAE.
 
 **Contact Us**
-Phone: [+971 55 946 0194](tel:+971 55 946 0194)
+Phone: +971 55 946 0194
 
 Email: [karsarliftsescalators@gmail.com](mailto:karsarliftsescalators@gmail.com)
 
