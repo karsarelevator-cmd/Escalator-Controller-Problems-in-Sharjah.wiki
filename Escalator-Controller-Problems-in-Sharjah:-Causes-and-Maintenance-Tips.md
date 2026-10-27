@@ -14,7 +14,10 @@ If an escalator stops repeatedly or displays an error code, arrange a profession
 ## Professional Escalator Services in Sharjah
 Timely troubleshooting and preventive maintenance can help reduce unexpected downtime and support dependable escalator operation in commercial and public buildings.
 Karsar Elevator & Escalator LLC provides elevator and escalator services across the UAE.
-Contact Us
+
+**Contact Us**
 Phone: [+971 55 946 0194](tel:+971 55 946 0194)
+
 Email: [karsarliftsescalators@gmail.com](mailto:karsarliftsescalators@gmail.com)
+
 Read the full article:[ https://karsarelevators.com/blog/escalator-controller-problems-in-sharjah/](https://karsarelevators.com/blog/escalator-controller-problems-in-sharjah/)
